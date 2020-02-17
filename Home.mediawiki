@@ -11,3 +11,4 @@ __TOC__
 == Movement ==
 == Exporting ==
 == Animation ==
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/b47.png]]
