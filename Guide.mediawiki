@@ -21,16 +21,16 @@ Of course, before we can start, we need a couple of things.
 ==== Avatar ====
 If you're reading this guide, you might already have an Avatar at hand, which you want to use.
 If not, there are a few sited where you can look around and get one:
-*[TODO: add sited where you can get avatars]
+*TODO: add sited where you can get avatars
 
 ==== Blender ====
 The version of blender doesn't really matter.
 The main thing is that we need a Plugin: [TODO: add plugin link]
 
 ==== Unity ====
-We can't just use any version of Unity! We need [TODO: add unity version-link]
+We can't just use any version of Unity! We need TODO add unity version-link
 
-Additionally we need a base-project: [TODO: add unit-project-link]
+Additionally we need a base-project: TODO: add unit-project-link
 
 This project contains all the stuff we need to make the Beat Saber avatar work.
 
