@@ -23,6 +23,10 @@ If you're reading this guide, you might already have an Avatar at hand, which yo
 If not, there are a few sited where you can look around and get one:
 *TODO: add sited where you can get avatars
 
+There are a couple of constrains though:
+
+In this guide, we assume that you have a Humanoid-Model (on two legs, with two arms and a head), which already has bones and textures.
+
 ==== Blender ====
 The version of blender doesn't really matter.
 The main thing is that we need a Plugin: TODO: add plugin link
