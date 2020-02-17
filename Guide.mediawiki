@@ -1,10 +1,40 @@
 __TOC__
 
 == Getting started ==
+Hi there. So, you want to show the world how much of a Weeb you are? Good! You've come to the right place!
+
+This guide is intended for people who have no prior knowledge in Unity / Blender, written by someone who had no knowledge of Unity / Blender. I'll try to cover as much of the basics as i can, so that you don't have to spend endless hours wondering and wading through all kinds of different tutorials.
+
 === Programms ===
+There are two main tools that we're going to need. Blender and Unity.
+
 ==== Blender ====
+We use Blender for two things:
+*Fixing the Model, if it's a VRChat or a MikuMikuDance model.
+*Creating animation keys (i.e. "eye blinking" or the grip)
+
 ==== Unity ====
+This is the tool we are going be using the most. We can do the rigging (so that the avatar moves with your movements), animations, grip (optional, instead of using Blender. More on that later)
+
 === Resources ===
+Of course, before we can start, we need a couple of things.
+==== Avatar ====
+If you're reading this guide, you might already have an Avatar at hand, which you want to use.
+If not, there are a few sited where you can look around and get one:
+*[TODO: add sited where you can get avatars]
+
+==== Blender ====
+The version of blender doesn't really matter.
+The main thing is that we need a Plugin: [TODO: add plugin link]
+
+==== Unity ====
+We can't just use any version of Unity! We need [TODO: add unity version-link]
+
+Additionally we need a base-project: [TODO: add unit-project-link]
+
+This project contains all the stuff we need to make the Beat Saber avatar work.
+
+(This project is also the reason why we need that very specific version of Unity)
 == Import Avatar ==
 == Grip for Sabers ==
 === Using Blender ===
