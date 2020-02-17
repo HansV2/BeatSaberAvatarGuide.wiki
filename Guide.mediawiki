@@ -2,6 +2,8 @@ __TOC__
 
 == Getting started ==
 === Programms ===
+==== Blender ====
+==== Unity ====
 === Resources ===
 == Import Avatar ==
 == Grip for Sabers ==
@@ -9,6 +11,10 @@ __TOC__
 === Using Unity ===
 == Correct Avatar size ==
 == Movement ==
-== Exporting ==
 == Animation ==
+== Exporting ==
+== Usage ==
+=== Beat Saber Mods ===
+=== LiV ===
+== In closing ==
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/b47.png]]
