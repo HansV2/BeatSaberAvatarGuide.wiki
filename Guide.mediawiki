@@ -21,7 +21,8 @@ Of course, before we can start, we need a couple of things.
 ==== Avatar ====
 If you're reading this guide, you might already have an Avatar at hand, which you want to use.
 If not, there are a few sited where you can look around and get one:
-*TODO: add sited where you can get avatars
+*[https://www.deviantart.com/mmd-many-downloads/gallery/30982807/model-downloads MikuMikuDance]
+*[https://vrcmods.com/ VRChat]
 
 There are a couple of constrains though:
 
