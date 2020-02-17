@@ -1,0 +1,20 @@
+==Setup==
+We can't just use any version of Unity! We need [https://download.unity3d.com/download_unity/57cc34175ccf/Windows64EditorInstaller/UnitySetup64-2018.1.6f1.exe version 2018.1.6f1]
+
+Additionally we need a base-project: [https://bs.assistant.moe/Avatars/resources/UnityProject.zip Here]
+
+You can to extract the sample-unity-project anywhere you like. Note that this will be your default workspace for your avatar.
+
+After you installed unity you have to start and create a unity-account and add your licence (it's free).
+
+[https://docs.unity3d.com/Manual/ManualActivationGuide.html Here is the guide to getting/activating your licence]
+
+After that it should look something like this (click on the circled "Open" and select the folder of the sample-project):
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_open_project.png]]
+
+==IMPORTANT==
+As you can see in the image above, i got quiet a few projects... all but one are broken in one way or another.
+Unity is very particular about how you have to do certain things and it is possible to easily brick your workspace if you have no idea what you're doing. So as a word of advice: Whenever you finish with a step you spent a fair amount of time on, copy your whole workspace somewhere else. So in case something goes horribly wrong, you can just restore your last good workspace, without losing too much progress.
+
+Seriously! Backup your stuff! I had to redo the whole thing at least 3 times and lost at least a day of work...
