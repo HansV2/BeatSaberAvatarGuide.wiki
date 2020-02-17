@@ -14,7 +14,24 @@ After that it should look something like this (click on the circled "Open" and s
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_open_project.png]]
 
 ==IMPORTANT==
-As you can see in the image above, i got quiet a few projects... all but one are broken in one way or another.
+As you can see in the image under "Setup", I have quiet a few projects... all but one are broken in one way or another.
 Unity is very particular about how you have to do certain things and it is possible to easily brick your workspace if you have no idea what you're doing. So as a word of advice: Whenever you finish with a step you spent a fair amount of time on, copy your whole workspace somewhere else. So in case something goes horribly wrong, you can just restore your last good workspace, without losing too much progress.
 
 Seriously! Backup your stuff! I had to redo the whole thing at least 3 times and lost at least a day of work...
+
+==Useful Scripts==
+You don't really need additional scripts, but they can come in handy further down the line.
+===Animation-Hierarchy-Editor===
+Useful when you add animations and need to move them around in the Hierarchy (which breaks the animation)
+[https://github.com/s-m-k/Unity-Animation-Hierarchy-Editor]
+===AvatarUtilWindow Unity Editor Script===
+If you dont like making the grip in Blender, you can use this script:
+
+[https://gist.github.com/Ibodan/b7dda90179d2bc28ba1ad920ffdeef33 Script with usage instructions by Ibodan]
+[https://gist.githubusercontent.com/Ibodan/b7dda90179d2bc28ba1ad920ffdeef33/raw/a4de73395bbd348c5bbc57357c77add6948ec08c/AvatarUtilWindow.cs Direct Link]
+
+(same installation process as with the "Animation-Hierarchy-Editor"-script)
+
+It's not as accurate, but less time-consuming. If you don't horribly mess up, the difference is barely noticable.
+
+I would recommend that to anyone that wants a model for situations where the viewer doesn't see the hands most of the time or where they're too far away from the camera to notice small imperfections.
