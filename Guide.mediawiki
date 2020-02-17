@@ -43,6 +43,8 @@ Additionally we need a base-project: [https://bs.assistant.moe/Avatars/resources
 This project contains all the stuff we need to make the Beat Saber avatar work.
 
 (This project is also the reason why we need that very specific version of Unity)
+
+[https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project Project setup]
 == Import Avatar ==
 == Grip for Sabers ==
 === Using Blender ===
