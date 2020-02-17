@@ -3,7 +3,7 @@ __TOC__
 == Getting started ==
 Hi there. So, you want to show the world how much of a Weeb you are? Good! You've come to the right place!
 
-This guide is intended for people who have no prior knowledge in Unity / Blender, written by someone who had no knowledge of Unity / Blender. I'll try to cover as much of the basics as i can, so that you don't have to spend endless hours wondering and wading through all kinds of different tutorials. Please take note that this is all from my experience/knowledge! There will be some instances where stuff can be acchieved a number of ways. I'll just put stuff here that I personally have used.
+This guide is intended for people who have no prior knowledge in Unity / Blender, written by someone who had no knowledge of Unity / Blender. I'll try to cover as much of the basics as I can, so that you don't have to spend endless hours wondering and wading through all kinds of different tutorials. Please take note that this is all from my experience/knowledge! There will be some instances where stuff can be acchieved a number of ways. I'll just put stuff here that I personally have used.
 
 === Programms ===
 There are two main tools that we're going to need. Blender and Unity.
