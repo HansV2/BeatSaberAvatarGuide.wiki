@@ -1,6 +1,6 @@
-The main thing we need is this Plugin: [https://github.com/michaeldegroot/cats-blender-plugin/releases Here]
+The main thing we need is this Plugin: [[https://github.com/michaeldegroot/cats-blender-plugin/releases]]
 
-Just follow the numbers:
+After you download the .zip, just follow the numbers (You do not have to extract the .zip!):
 
 
 Installing the CATS plugin
