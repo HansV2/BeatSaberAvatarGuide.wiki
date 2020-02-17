@@ -37,4 +37,4 @@ It's not as accurate, but less time-consuming. If you don't horribly mess up, th
 
 I would recommend that to anyone that wants a model for situations where the viewer doesn't see the hands most of the time or where they're too far away from the camera to notice small imperfections.
 
-At this point I'd like to take a second to also recommend you to join the [https://discord.gg/beatsabermods Beat Saber discord]. We have a dedicated modeling-channel with all kinds of people and knowledge present. (You can look through the pinned message, where a lot of scripts for various stuff are provided by community-members)
+At this point I'd like to take a second to also recommend you to join the [https://discord.gg/beatsabermods Beat Saber discord]. We have a dedicated modeling-channel with all kinds of people and knowledge present. (You can look through the pinned message, there you can find a lot of scripts for various stuff)
