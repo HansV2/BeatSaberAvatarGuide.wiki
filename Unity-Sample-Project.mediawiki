@@ -3,13 +3,13 @@ We can't just use any version of Unity! We need [https://download.unity3d.com/do
 
 Additionally we need a base-project: [https://bs.assistant.moe/Avatars/resources/UnityProject.zip Here]
 
-You can to extract the sample-unity-project anywhere you like. Note that this will be your default workspace for your avatar.
+You can to extract the base-unity-project anywhere you like. Note that this will be your default workspace for your avatar.
 
 After you installed unity you have to start and create a unity-account and add your licence (it's free).
 
 [https://docs.unity3d.com/Manual/ManualActivationGuide.html Here is the guide to getting/activating your licence]
 
-After that it should look something like this (click on the circled "Open" and select the folder of the sample-project):
+After that it should look something like this (click on the circled "Open" and select the folder of the base-project):
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_open_project.png]]
 
