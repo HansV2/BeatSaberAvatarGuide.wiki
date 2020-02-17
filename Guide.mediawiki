@@ -46,6 +46,9 @@ This project contains all the stuff we need to make the Beat Saber avatar work.
 
 [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project Project setup and more details]
 == Import Avatar ==
+Alright
+=== Blender ===
+=== Unity ===
 == Grip for Sabers ==
 === Using Blender ===
 === Using Unity ===
