@@ -1,4 +1,4 @@
-Since i never used Blender befire, I struggeled quiet a bit to "get it"
+The main thing we need is this Plugin: [https://github.com/michaeldegroot/cats-blender-plugin/releases Here]
 
 Just follow the numbers:
 
