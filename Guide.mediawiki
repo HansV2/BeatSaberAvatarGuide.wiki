@@ -29,7 +29,8 @@ In this guide, we assume that you have a Humanoid-Model (on two legs, with two a
 
 ==== Blender ====
 The version of blender doesn't really matter.
-The main thing is that we need a Plugin: TODO: add plugin link
+
+The main thing is that we need a Plugin: [https://github.com/michaeldegroot/cats-blender-plugin/releases Here]
 
 ==== Unity ====
 We can't just use any version of Unity! We need TODO add unity version-link
