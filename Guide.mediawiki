@@ -33,7 +33,7 @@ The version of blender doesn't really matter.
 
 The main thing we need is this Plugin: [https://github.com/michaeldegroot/cats-blender-plugin/releases Here]
 
-[https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Blender-CATS-Plugin More details]
+[https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Blender-CATS-Plugin Installation and more details]
 
 ==== Unity ====
 We can't just use any version of Unity! We need [https://download.unity3d.com/download_unity/57cc34175ccf/Windows64EditorInstaller/UnitySetup64-2018.1.6f1.exe version 2018.1.6f1]
