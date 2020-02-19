@@ -1,0 +1,28 @@
+==Plugin==
+The main thing we need is this Plugin: [https://github.com/michaeldegroot/cats-blender-plugin/releases here]
+
+After you download the .zip, just follow the numbers (You do not have to extract the .zip!):
+
+
+Installing the CATS plugin
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/install_cats_plugin.png]]
+
+Get the CATS menu to show up (instead of clicking, you can also press the "n"-key)
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/get_cats_plugin_view.png]]
+
+==Controlling the view==
+Movement is not as intuitive as it should be.
+===Rotating===
+To rotate the view you have to left-click and hold one of the axis.
+
+You can find the axis in the upper-right corner, x / y / z
+
+To center the view around something, select the object you want to have centered and press "comma" on your num-pad (",")
+===Moving===
+To move the view you have to left-click and hold the hand-symbol in the upper-right corner.
+
+It's on the left side of the Rotation-Control.
+===Zooming===
+To zoom you can use the mouse-wheel or the arrow-keys.
