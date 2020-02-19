@@ -80,11 +80,13 @@ Go into your sample-project folder, into "Assets", create a new folder and copy 
 
 Within that folder also create a folder named "Materials" and copy all of the images that came with the model, into it.
 
-Now, if the sample-project isn't already open, go [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project#Setup here] and do the "Setup" part. Otherwise, just focusing Unity loads the new folders/files and it should look something like this:
+Now, if the sample-project isn't already open, go [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project#Setup here] and do the "Setup" part. Otherwise, just focusing Unity loads the new folders/files and it should look something like this
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_model_folder.png]]
 
 Next, you need to create a "base"-object. Right-click in the "Hierarchy"-view and select "Create Empty". 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_create_base.png]]
+
 Select the new Object and press F2 to rename it to whatever you want.
 As you may have notices, this new object is floating somewhere in space, set it's position to 0.
 
@@ -95,7 +97,9 @@ Before you go any further, check that all of the scripts are present! We just wa
 
 Select "Add new Component" in the inspector view (where you also set the position of the new object to 0)
 and write "IK" check what pops up, then replace the input with "ava", then "bone" and then "anim". It should look something like this (in sequence when you type):
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_check_scripts.png]]
+
 Just for completeness-sake (you don't need to add them just yet!):
 #Matches your real-world movements to the avatar and moves the legs if you dont have full-body-tracking
 #Adds meta-data to the avatar (creator/name/profile-image)
@@ -105,6 +109,7 @@ Just for completeness-sake (you don't need to add them just yet!):
 To finish importing your avatar in unity simply go into the folder where you copied the .fbx and drag it ontop the the GameObject you created previously:
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_drag_model.png]]
+
 Note the "arrow", when it's pointing down, that means that the avatar is within that object. Clicking on it should behave like a list, hiding the items below it when closed.
 
 You probably noticed that the avatar looks "broken" like when we did import it into Blender. It's not actually broken, the textures are just missing....
