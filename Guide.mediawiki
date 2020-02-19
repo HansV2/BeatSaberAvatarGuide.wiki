@@ -91,7 +91,20 @@ As you may have notices, this new object is floating somewhere in space, set it'
 Do do that select the object and set all values, except the scale, in the "Inspector"-window to 0:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_create_base_position.png]]
 
-=== Textures ===
+Before you go any further, check that all of the scripts are present! We just want to be sure to not work with an already broken project.
+
+Select "Add new Component" in the inspector view (where you also set the position of the new object to 0)
+and write "IK" check what pops up, then replace the input with "ava", then "bone" and then "anim". It should look something like this (in sequence when you type):
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_check_scripts.png]]
+Just for completeness-sake:
+#Matches your real-world movements to the avatar and moves the legs if you dont have full-body-tracking
+#Adds meta-data to the avatar (creator/name/profile-image)
+#Makes the bones move (i.e. clothes/hair) depending on avatar movement
+#"Animation" lets you create animations and "Animator" controls the animations (i.e. when they start/stop)
+
+To finish importing your avatar in unity simply go into the folder where you copied the .fbx and drag it ontop the the GameObject you created previously:
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_drag_model.png]]
+Note the "arrow", when it's pointing down, that means that the avatar is within that object. Clicking on it should behave like list, hiding the items below it when closed.
 
 == Correct Avatar size ==
 == Grip for Sabers ==
