@@ -72,7 +72,13 @@ You can save it anywhere, but you might as well go to the unity-base-project, cr
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/unity_folder.PNG]]
 === Unity ===
 You should have a .fbx file which was fixed by the CATS-plugin in Blender.
-If the sample-project isn't already open, go [[https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project#Setup here]] and do the "Setup" part!
+
+Go into your sample-project folder, into "Assets", create a new folder and copy the .fbx file there:
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/unity_folder.PNG]]
+
+If the sample-project isn't already open, go [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project#Setup here] and do the "Setup" part!
+
+
 
 == Grip for Sabers ==
 === Using Blender ===
