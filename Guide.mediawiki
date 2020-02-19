@@ -91,6 +91,7 @@ As you may have notices, this new object is floating somewhere in space, set it'
 Do do that select the object and set all values, except the scale, in the "Inspector"-window to 0:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_create_base_position.png]]
 
+=== Textures ===
 
 == Correct Avatar size ==
 == Grip for Sabers ==
