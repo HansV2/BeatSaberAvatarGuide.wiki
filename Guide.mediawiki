@@ -71,6 +71,9 @@ This is not the only message that can appear. The Plugin just tries to prevent y
 You can save it anywhere, but you might as well go to the unity-base-project, create a new folder under "Assets" and save it there.
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/unity_folder.PNG]]
 === Unity ===
+You should have a .fbx file which was fixed by the CATS-plugin in Blender.
+If the sample-project isn't already open, go [[https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project#Setup here]] and do the "Setup" part!
+
 == Grip for Sabers ==
 === Using Blender ===
 === Using Unity ===
