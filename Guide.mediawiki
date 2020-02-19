@@ -103,6 +103,7 @@ Just for completeness-sake (you don't need to add them just yet!):
 #"Animation" lets you create animations and "Animator" controls the animations (i.e. when they start/stop)
 
 To finish importing your avatar in unity simply go into the folder where you copied the .fbx and drag it ontop the the GameObject you created previously:
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_drag_model.png]]
 Note the "arrow", when it's pointing down, that means that the avatar is within that object. Clicking on it should behave like a list, hiding the items below it when closed.
 
