@@ -25,4 +25,4 @@ To move the view you have to left-click and hold the hand-symbol in the upper-ri
 
 It's on the left side of the Rotation-Control.
 ===Zooming===
-To zoom you can use the mouse-wheel or the arrow-keys.
+To zoom you can use the mouse-wheel.
