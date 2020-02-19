@@ -96,7 +96,7 @@ Before you go any further, check that all of the scripts are present! We just wa
 Select "Add new Component" in the inspector view (where you also set the position of the new object to 0)
 and write "IK" check what pops up, then replace the input with "ava", then "bone" and then "anim". It should look something like this (in sequence when you type):
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_check_scripts.png]]
-Just for completeness-sake:
+Just for completeness-sake (you don't need to add them just yet!):
 #Matches your real-world movements to the avatar and moves the legs if you dont have full-body-tracking
 #Adds meta-data to the avatar (creator/name/profile-image)
 #Makes the bones move (i.e. clothes/hair) depending on avatar movement
@@ -104,7 +104,9 @@ Just for completeness-sake:
 
 To finish importing your avatar in unity simply go into the folder where you copied the .fbx and drag it ontop the the GameObject you created previously:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_drag_model.png]]
-Note the "arrow", when it's pointing down, that means that the avatar is within that object. Clicking on it should behave like list, hiding the items below it when closed.
+Note the "arrow", when it's pointing down, that means that the avatar is within that object. Clicking on it should behave like a list, hiding the items below it when closed.
+
+You probably noticed that the avatar looks "broken" like when we did import it into Blender. It's not actually broken, the textures are just missing....
 
 == Correct Avatar size ==
 == Grip for Sabers ==
