@@ -44,8 +44,32 @@ This project contains all the stuff we need to make the Beat Saber avatar work.
 
 [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project Project setup and more details]
 == Import Avatar ==
-Alright
+Alright, so you got yourself an avatar you want to port to Beat Saber? If not, go and find one.
 === Blender ===
+The first thing we want to do is to import the avatar in Blender.
+
+Open the CATS menu, click on the giant "Import Model" button and select your avatar.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_import_1.PNG]]
+
+Oh my god! The model has no textures and looks kind of broken! Don't worry:
+
+The CATS menu changed and has a "Fix Model"-button, click on it.
+
+This could take a couple of seconds. When it's done the model should look like it's supposed to look. With textures and all.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_import_2.PNG]]
+
+The highlighted things are the "bones", which we'll need for our model to be able to move. If the mdoel you imported doesn't have bones, you need another model or you can add bones yourself (but this is not covered in this guide).
+
+Next you can click on the "Export Model" button in the CATS menu. This can result in the following message:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_export_error_1.PNG]]
+
+This is not the only message that can appear. The Plugin just tries to prevent you from creating a performance-destroying avatar. But if you're confident in your machine, it doesn't really matter since only you will have to take the performance hit.
+
+You can save it anywhere, but you might as well go to the unity-base-project, create a new folder under "Assets" and save it there.
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/unity_folder.PNG]]
 === Unity ===
 == Grip for Sabers ==
 === Using Blender ===
