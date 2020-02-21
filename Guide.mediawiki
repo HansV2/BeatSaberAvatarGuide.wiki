@@ -117,8 +117,9 @@ To finish importing your avatar in unity simply go into the folder where you cop
 Note the "arrow", when it's pointing down, that means that the avatar is within that object. Clicking on it should behave like a list, hiding the items below it when closed.
 
 You probably noticed that the avatar looks "broken" like when we did import it into Blender. It's not actually broken, we just need to setup the model correctly.
+==== Rig ====
 
-To do that select the .fbx in the "Project"-view. The inspector on the right should now look like this:
+Select the .fbx in the "Project"-view. The inspector on the right should now look like this:
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_setup.png]]
 
@@ -140,9 +141,36 @@ If something is assigned twice and you have no other bone that could fit (i.e. y
 
 After you fixed the mapping, click "Apply" and then "Done", to get back to the default-view.
 
+==== Materials/Textures ====
 Lets fix the materials next. Go to "Materials" and click on "Extract Textures" (select the same folder the model is saved in, within your base-project) and after that "Extract Materials".
 
 Depending on what you did in unity and how the avatar was textured/exported it can be that "Extract Textures" is greyed out. If that is the case [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-fix-no-embedded-textures click here and come back after following the steps]
+
+==== Shader ====
+As mentioned earlier, Beat Saber can not use default shaders.
+
+Select the "Body" in your Hierarchy:
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_shader_fix_1.png]]
+
+This changes the inspector and you can change the shaders like this (Changing the shader will sometimes remove the texture that is already present. So open and select the texture beforehand, so that you can re-add it more easily):
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_shader_fix_2.png]]
+
+My favourites are one of the "Unlit Glow" or "Transparent", but you can play around and find what works for your avatar. Just remember that it will look slightly different in-game than in unity.
+
+After you selected a shader, you have to open the material and add the texture.
+
+Do...that...for...every...material.
+
+When you're done, your avatar should look alright again.
+
+(Remember to make a backup of your workspace after every major step!)
+
+==== Scripts ====
+
+Lets add the scripts that are required for everything to work.
+
+
 
 == Correct Avatar size ==
 == Grip for Sabers ==
