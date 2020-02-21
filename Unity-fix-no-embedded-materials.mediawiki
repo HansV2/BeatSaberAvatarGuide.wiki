@@ -1,0 +1,3 @@
+Depending on what you did in blender and how the avatar was textures/exported it can be the case that "Extract Textures" is greyed out. That means that you textures are somewhere else (probably within the folder of the original avatar) and not embedded within the model.
+
+To use these textures change the "Location" from "Use Embedded Materials" to "Use External Materials (Legacy)" and click "Apply". This should create a "Materials"-folder with the materials in it. Now go to the folder of the original avatar and copy the textures into this folder.
