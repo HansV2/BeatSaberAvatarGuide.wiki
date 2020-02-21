@@ -70,6 +70,8 @@ Next you can click on the "Export Model" button in the CATS menu. This can resul
 
 This is not the only message that can appear. The Plugin just tries to prevent you from creating a performance-destroying avatar. But if you're confident in your machine, it doesn't really matter since only you will have to take the performance hit.
 
+For the case of too many materials, it would be wise to follow the instructions of the CATS-Plugin, because we have to change the default-shaders with BeatSaber-shaders. This has to be done for each material, so, more materials = more time spent changing the shaders.
+
 You can save it anywhere, but you might as well go to the unity-base-project, create a new folder under "Assets" and save it there.
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/unity_folder.PNG]]
 === Unity ===
@@ -77,8 +79,6 @@ You should have a .fbx file which was fixed by the CATS-plugin in Blender.
 
 Go into your sample-project folder, into "Assets", create a new folder and copy the .fbx file there:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/unity_folder.PNG]]
-
-Within that folder also create a folder named "Materials" and copy all of the images that came with the model, into it.
 
 Now, if the sample-project isn't already open, go [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Sample-Project#Setup here] and do the "Setup" part. Otherwise, just focusing Unity loads the new folders/files and it should look something like this
 
@@ -106,13 +106,45 @@ Just for completeness-sake (you don't need to add them just yet!):
 #Makes the bones move (i.e. clothes/hair) depending on avatar movement
 #"Animation" lets you create animations and "Animator" controls the animations (i.e. when they start/stop)
 
+Also check that the "Avatar Export"-window is present:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/unity_avatar_export_window.PNG]]
+
 To finish importing your avatar in unity simply go into the folder where you copied the .fbx and drag it ontop the the GameObject you created previously:
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_drag_model.png]]
 
 Note the "arrow", when it's pointing down, that means that the avatar is within that object. Clicking on it should behave like a list, hiding the items below it when closed.
 
-You probably noticed that the avatar looks "broken" like when we did import it into Blender. It's not actually broken, the textures are just missing....
+You probably noticed that the avatar looks "broken" like when we did import it into Blender. It's not actually broken, we just need to setup the model correctly.
+
+To do that select the .fbx in the "Project"-view. The inspector on the right should now look like this:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_setup.png]]
+
+Go to "Rig" and unter "Animation Type" select "Humanoid" and click "Apply". After that, it should look like this:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_rig_configure.png]]
+
+Depending on how the model was rigged, it's possible that the humanoid-rigging has some problems. This can include, but is not limmited to, missing bones, bones that are assigned twice or wrongly assigned bones.
+
+To fix that click on "Configure", which should bring you to this view:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_rig_mapping.png]]
+
+Most commonly these errors can occur at the "Head", so click on it and check that everything looks right.
+
+If something is assigned twice and you have no other bone that could fit (i.e. you don't have a "jaw") you can select "none". To change the assignment click the little circle on the right of a bone (with the model used here, it wrongly assigned hair as jaw):
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_rig_mapping_fix.png]]
+
+After you fixed the mapping, click "Apply" and then "Done", to get back to the default-view.
+
+Lets fix the materials next. Go to "Materials" and click on "Extract Textures" (select the same folder the model is saved in, within your base-project) and after that "Extract Materials".
+
+Depending on what you did in unity and how the avatar was textured/exported it can be that "Extract Textures" is greyed out. That means that you textures are somewhere else (probably within the folder of the original avatar)
+
+To use these textures change the "Location" from "Use Embedded Materials" to "Use External Materials (Legacy)" and click "Apply". This should create a "Materials"-folder
 
 == Correct Avatar size ==
 == Grip for Sabers ==
