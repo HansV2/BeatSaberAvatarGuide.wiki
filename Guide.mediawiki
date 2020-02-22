@@ -202,6 +202,21 @@ Next select one of the shoulders, or arms. Use the rotate-tool and rotate the pa
 
 As you can see, the arms don't quiet match. To fix that we need to go back into Blender.
 
+In the CATS-Plugin, import the .fbx-file you initially exportet (the one you saved within the base-project). Depending on what you previously did with the materials/textures it might look broken. but don't worry about that.
+
+Click on "Start Pose Mode" and "hide" the body (we only need to modify the bones)
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_model_size_1.png]]
+
+Next, select the rezise-tool (1), then select the Hand-bone (2), go to the bone-tab (3), into the "Relations"-accordion (4) and UNCHECK "Inherit Scale" (5)
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_model_size_2.png]]
+
+Do the same thing for the other side.
+
+Now select the arms. You can do that by holding "shift", while clicking on the bones you want to select.
+Select both arms! Otherwise we probably would end up with one arm being longer than the other.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_model_size_3.png]]
 == Grip for Sabers ==
 === Using Blender ===
 === Using Unity ===
