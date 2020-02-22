@@ -230,7 +230,11 @@ Repeat that process until your wrists match with the FullBodyTemplate. The more 
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_7.png]]
 
-And done! For now at least. You can now delete the FullBodyTemplate in the hierarchy by selecting it and pressing DEL.
+And done! For now at least.
+
+Depending on your avatar you might have to do the Blender-stretching on other places too (i.e. legs). This, however, is not covered in this guide, since i have never done it myself.
+
+You can now delete the FullBodyTemplate in the hierarchy by selecting it and pressing DEL.
 
 == Grip for Sabers ==
 === Using Blender ===
