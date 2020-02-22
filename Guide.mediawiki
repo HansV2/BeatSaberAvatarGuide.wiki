@@ -237,7 +237,27 @@ Depending on your avatar you might have to do the Blender-stretching on other pl
 You can now delete the FullBodyTemplate in the hierarchy by selecting it and pressing DEL.
 
 == Grip for Sabers ==
+You want to hold your sabers in your hands, so you need to add a grip.
+
+There are 2 methods we can use, Blender-way and the Unity-way. I prefer the Unity-way, since it's quicker and easier.
+(and I don't really like the usability of Blender)
+
+These two are differnt ways to do the same thing. So you have to do only one.
 === Using Blender ===
+Import the .fbx through the CATS-plugin and go into pose-mode. Then rotate each bone until you are happy with the "grip". Then press "Pose to Shape Key" and give it a name. 
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_hand.png]]
+
+ATTENTION: I have yet to find a way to edit shape-keys after the fact. So the shape-key saved is final.
+
+Now just export the model, overwriting the model in the unity-base-project.
+
+Back in unity select the Body and open the "Blend Shapes" There you should see your "shape key".
+
+the values are between 0 and 100, whereas 0 = off and 100 = on, 50 would he "half-way". So to activate your "grip" set the value to 100.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_unity_hand.png]]
+
 === Using Unity ===
 == Movement ==
 == Animation ==
