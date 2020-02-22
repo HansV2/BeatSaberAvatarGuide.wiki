@@ -191,15 +191,15 @@ Some avatars don't have a "real" T-Pose and thus it's impossible to accurately s
 
 Go into "Play-Mode" and move the arms there.
 
-[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_4.png]]
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_5.png]]
 
 Nothing you do in Play-mode will get saved. So once you exit Play-mode (clicking on the "play"-button again) everything you did will be reset.
 
-[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_5.png]]
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_6.png]]
 
 Next select one of the shoulders, or arms. Use the rotate-tool and rotate the part until it lines up with the template-model.
 
-[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_5.png]]
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_6.png]]
 
 As you can see, the arms don't quiet match. To fix that we need to go back into Blender.
 
