@@ -217,6 +217,21 @@ Now select the arms. You can do that by holding "shift", while clicking on the b
 Select both arms! Otherwise we probably would end up with one arm being longer than the other.
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_model_size_3.png]]
+
+Use the red-handle (x-axis) to make your arms a little bit longer. Click "Apply as rest-pose" to apply your changes.
+
+Then you can export your avatar again. Overwrite the one within the base-project.
+
+If you go back into unity now, it should update your model to reflect the changes you made in Blender.
+
+In case that you are still in Play-mode, you have to exit it, to see your changes.
+
+Repeat that process until your wrists match with the FullBodyTemplate. The more accurate the better, but you don't need to do it perfectly.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_7.png]]
+
+And done! For now at least. You can now delete the FullBodyTemplate in the hierarchy by selecting it and pressing DEL.
+
 == Grip for Sabers ==
 === Using Blender ===
 === Using Unity ===
