@@ -166,13 +166,43 @@ When you're done, your avatar should look alright again.
 
 (Remember to make a backup of your workspace after every major step!)
 
-==== Scripts ====
-
-Lets add the scripts that are required for everything to work.
-
-
-
 == Correct Avatar size ==
+Different avatars have different sizes. We need to make the arms, hips, head and legs the correct size.
+
+If we don't do this, for example, your sabers will look like as if they are floating when you extend your real-world arms.
+
+In the base-project go into the folder "TemplateFullBody" and drag the .fbx into the scene and set the position to 0/0/0:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_1.png]]
+
+Since you can't really see your own avatar, move the full-body-template back a bit (negative Z-value):
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_2.png]]
+
+Now select your avatar in the hierarchy and select the scale-tool
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_3.png]]
+
+In the scene-view, click and hold the white square and move it in such a way that the avatar grows/shrinks so roughly fit the FullBodyTemplate. After every move, set the Position to 0/0/0 again.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_4.png]]
+
+Some avatars don't have a "real" T-Pose and thus it's impossible to accurately scale the arms. But don't just move the arms around, since this will mess with your model.
+
+Go into "Play-Mode" and move the arms there.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_4.png]]
+
+Nothing you do in Play-mode will get saved. So once you exit Play-mode (clicking on the "play"-button again) everything you did will be reset.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_5.png]]
+
+Next select one of the shoulders, or arms. Use the rotate-tool and rotate the part until it lines up with the template-model.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_size_5.png]]
+
+As you can see, the arms don't quiet match. To fix that we need to go back into Blender.
+
 == Grip for Sabers ==
 === Using Blender ===
 === Using Unity ===
