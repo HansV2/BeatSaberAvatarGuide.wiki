@@ -150,6 +150,7 @@ Depending on what you did in unity and how the avatar was textured/exported it c
 As mentioned earlier, Beat Saber can not use default shaders.
 
 Select the "Body" in your Hierarchy:
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_import_model_shader_fix_1.png]]
 
 This changes the inspector and you can change the shaders like this (Changing the shader will sometimes remove the texture that is already present. So open and select the texture beforehand, so that you can re-add it more easily):
@@ -255,7 +256,7 @@ Select your avatar, click on "Add Component" and add one, then the other.
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_script_IK.png]]
 
-We need to configure the "IK Manager Advanced", but lets do that after we finished doing [[Grip for Sabers]]
+We need to configure the "IK Manager Advanced", but lets do that after we finished doing [[#Grip for Sabers]]
 
 == Grip for Sabers ==
 You want to hold your sabers in your hands, so you need to add a grip.
