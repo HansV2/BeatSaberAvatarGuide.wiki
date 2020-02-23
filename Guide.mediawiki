@@ -296,6 +296,7 @@ This should add a "rod" in the right hand and a couple of objects in the Hierarc
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_hand_2.png]]
 
 Now you just need to select the "rotate" tool, go to the right-hand and move the fingers in such a way that they resemble a grip.
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_hand_3.png]]
 
 The "rod" will, most likely, not match with your hands! Don't worry about that too much. As I initially said, you can sink a lot of time into the grip.
@@ -305,10 +306,11 @@ When you're done with the right hand, just click "Mirror Right Hand Pose to => L
 You can also delete the "HandTargetGuide"-Object.
 
 == Movement ==
-== Animation ==
 == Exporting ==
 == Usage ==
 === Beat Saber Mods ===
 === LiV ===
+== Dynamic Bones ==
+== Animation ==
 == In closing ==
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/b47.png]]
