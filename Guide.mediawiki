@@ -261,6 +261,8 @@ We need to configure the "IK Manager Advanced", but lets do that after we finish
 == Grip for Sabers ==
 You want to hold your sabers in your hands, so you need to add a grip.
 
+This can be, by far, the most time-consuming process. Simply because you have no real way to preview how the grip will look in-game. So you have to export your avatar, go into Beat Saber, check the grip, back into Unity to make adjustments, rinse repeat until you're satisfied.
+
 There are 2 methods we can use, Blender-way and the Unity-way. I prefer the Unity-way, since it's quicker and easier.
 (and I don't really like the usability of Blender)
 
@@ -281,6 +283,23 @@ the values are between 0 and 100, whereas 0 = off and 100 = on, 50 would he "hal
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_unity_hand.png]]
 
 === Using Unity ===
+This method WILL NOT enable you to do a "perfect" grip. It's quick'n dirty.
+
+To add a grip in Unity we need the [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Base-Project#avatarutilwindow-unity-editor-script avatarutilwindow-unity-editor-script]
+
+Click on "Window" and "Avatar Utility". This should open a new window where you can click "Maintain Hand Targets"
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_hand_1.png]]
+
+This should add a "rod" in the right hand and a couple of objects in the Hierarchy.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_hand_2.png]]
+
+Now you just need to select the "rotate" tool, go to the right-hand and move the fingers in such a way that they resemble a grip.
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_hand_3.png]]
+
+The "rod" will, most likely, not match with your hands! Don't worry about that too much. As I initially said, you can sink a lot of time into the grip.
+
 == Movement ==
 == Animation ==
 == Exporting ==
