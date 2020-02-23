@@ -300,6 +300,10 @@ Now you just need to select the "rotate" tool, go to the right-hand and move the
 
 The "rod" will, most likely, not match with your hands! Don't worry about that too much. As I initially said, you can sink a lot of time into the grip.
 
+When you're done with the right hand, just click "Mirror Right Hand Pose to => Left Hand", in the "Avatar Utility"-window.
+
+You can also delete the "HandTargetGuide"-Object.
+
 == Movement ==
 == Animation ==
 == Exporting ==
