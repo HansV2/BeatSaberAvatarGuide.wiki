@@ -236,6 +236,8 @@ Depending on your avatar you might have to do the Blender-stretching on other pl
 
 You can now delete the FullBodyTemplate in the hierarchy by selecting it and pressing DEL.
 
+== Movement ==
+
 == Grip for Sabers ==
 You want to hold your sabers in your hands, so you need to add a grip.
 
@@ -259,7 +261,6 @@ the values are between 0 and 100, whereas 0 = off and 100 = on, 50 would he "hal
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_unity_hand.png]]
 
 === Using Unity ===
-== Movement ==
 == Animation ==
 == Exporting ==
 == Usage ==
