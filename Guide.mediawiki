@@ -236,7 +236,26 @@ Depending on your avatar you might have to do the Blender-stretching on other pl
 
 You can now delete the FullBodyTemplate in the hierarchy by selecting it and pressing DEL.
 
-== Movement ==
+== Essential Scripts ==
+Remeber the Scripts from the beginning? Now we add them! Well... at least the ones that are essential.
+
+=== Avatar Descriptor ===
+This one has the information that gets added when you export the avatar.
+
+Select the base of your avatar, click on "Add Component" and add it.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_script_avatar_descriptor.png]]
+
+Fill out the information as you see fit.
+
+=== IK Manager ===
+We need two scripts here, one is "IK Manager Advanced" and the other is "VRIK", these scripts are for the movement.
+
+Select your avatar, click on "Add Component" and add one, then the other.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_script_IK.png]]
+
+We need to configure the "IK Manager Advanced", but lets do that after we finished doing [[Grip for Sabers]]
 
 == Grip for Sabers ==
 You want to hold your sabers in your hands, so you need to add a grip.
@@ -261,6 +280,7 @@ the values are between 0 and 100, whereas 0 = off and 100 = on, 50 would he "hal
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_unity_hand.png]]
 
 === Using Unity ===
+== Movement ==
 == Animation ==
 == Exporting ==
 == Usage ==
