@@ -256,7 +256,7 @@ Select your avatar, click on "Add Component" and add one, then the other.
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_script_IK.png]]
 
-We need to configure the "IK Manager Advanced", but lets do that after we finished doing [[#Grip for Sabers]]
+We need to configure the "IK Manager Advanced", but lets do that after we finished doing [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#grip-for-sabers Grip for Sabers]
 
 == Grip for Sabers ==
 You want to hold your sabers in your hands, so you need to add a grip.
