@@ -329,6 +329,14 @@ When you're done with the right hand, just click "Mirror Right Hand Pose to => L
 You can also delete the "HandTargetGuide"-Object.
 
 == Movement ==
+You need to create a couple of empty objects on the base:
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_1.png]]
+Create and same them:
+* Head
+* Body
+* LeftHand (you halready have that if you were [[#Using Unity]] while creating the grip)
+* RightHand (you halready have that if you were [[#Using Unity]] while creating the grip)
+
 == Exporting ==
 == Dynamic Bones ==
 == Animation ==
