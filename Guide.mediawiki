@@ -24,6 +24,8 @@ There are a couple of reasons why you would do that:
 * can use model in other games / more versatility
 * dynamic camera angles (i.e. selfy-cam that follows you)
 
+You can also import Beat Saber avatars into LiV, so you can still follow this guide though
+
 === Programms ===
 There are two main tools that we're going to need. Blender and Unity.
 
