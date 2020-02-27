@@ -3,6 +3,27 @@ __TOC__
 == Getting started ==
 This guide is intended for people who have no prior knowledge in Unity / Blender, written by someone who had no knowledge of Unity / Blender. I'll try to cover as much of the basics as I can, so that you don't have to spend endless hours wondering and wading through all kinds of different tutorials. Please take note that this is all from my experience/knowledge! There will be some instances where stuff can be acchieved a number of ways. I'll just put stuff here that I personally have used.
 
+=== Usage ===
+Before you start doing anything, you have to know what you want to use your model for.
+
+==== Beat Saber Mods ====
+To use an avatar with Beat Saber exclusively you need the Avatars-Mod and you need to go through the process of converting the model, which this guide focuses on.
+
+There are a couple of reasons why you would do that:
+* switching avatars within Beat Saber
+* lesser performance-hit by not having to run any extra programs
+* triggering animations based on in-game events (i.e. on combo / fail / success)
+
+==== LiV ====
+LiV is an application that lets you use an avatar as well as mixed-reality.
+Since you'll be running Beat Saber and LiV you'll have to take a bigger performance-hit.
+You can use a vider variety of avatars, maybe even without having to convert them (I think VRChat models work out of the box?)
+
+There are a couple of reasons why you would do that:
+* more shaders/better lighting
+* can use model in other games / more versatility
+* dynamic camera angles (i.e. selfy-cam that follows you)
+
 === Programms ===
 There are two main tools that we're going to need. Blender and Unity.
 
@@ -307,9 +328,6 @@ You can also delete the "HandTargetGuide"-Object.
 
 == Movement ==
 == Exporting ==
-== Usage ==
-=== Beat Saber Mods ===
-=== LiV ===
 == Dynamic Bones ==
 == Animation ==
 == In closing ==
