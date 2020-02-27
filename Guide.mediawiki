@@ -331,11 +331,25 @@ You can also delete the "HandTargetGuide"-Object.
 == Movement ==
 You need to create a couple of empty objects on the base:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_1.png]]
-Create and same them:
+Create and name them:
 * Head
 * Body
-* LeftHand (you halready have that if you were [[#Using Unity]] while creating the grip)
-* RightHand (you halready have that if you were [[#Using Unity]] while creating the grip)
+* LeftHand (you halready have that if you were [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#using-unity using Unity] while creating the grip)
+* RightHand (you halready have that if you were [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#using-unity using Unity] while creating the grip)
+
+You can easily rename an Object by selecting it and pressing "F2".
+
+=== Head ===
+Move the object you name "Head" in front of the head of the avatar. It should be where you later want the "Camera" to be. Place it slightly in front of the head, otherwise you'll the the inside of the head when you put your headset on.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_2.png]]
+
+When you're happy with the position go to the Head of the avatar and create an empty object there and name it "HeadTarget". Then Drag it onto the "Head"-object you created earlier:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_3.png]]
+
+ATTENTION:
+If you move the "Head" now, you'll have to delete and re-create the "HeadTarget" and drag it into the "Head" again.
 
 == Exporting ==
 == Dynamic Bones ==
