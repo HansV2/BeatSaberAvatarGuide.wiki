@@ -351,6 +351,9 @@ When you're happy with the position go to the Head of the avatar and create an e
 ATTENTION:
 If you move the "Head" now, you'll have to delete and re-create the "HeadTarget" and drag it into the "Head" again.
 
+=== Body ===
+
+
 == Exporting ==
 == Dynamic Bones ==
 == Animation ==
