@@ -347,6 +347,9 @@ Now you just need to select the "rotate" tool, go to the right-hand and move the
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_hand_3.png]]
 
+When you're done with one hand, you can set the x-value to the equal negative value to place it in the other hand. then just repeat the hand-forming.
+
+After you're done, you can delete the cube.
 
 == Movement ==
 You need to create a couple of empty objects on the base:
