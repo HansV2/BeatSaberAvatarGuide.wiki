@@ -332,7 +332,7 @@ When you're done with the right hand, just click "Mirror Right Hand Pose to => L
 You can now delete the "HandTargetGuide"-Object.
 
 ==== Individual ====
-A Handy Way to Get Your Avatar's Saber Grip Just Right
+Create the two hand-objects as descriped in the first part of [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#movement Movement]
 
 *Make a Cube (3D Object) in Unity, and scale it to .025/.025/.2; (This will be your default BS grip reference.)
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_2_hand_1.png]]
