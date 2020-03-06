@@ -306,6 +306,9 @@ the values are between 0 and 100, whereas 0 = off and 100 = on, 50 would he "hal
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/blender/Blender_unity_hand.png]]
 
 === Using Unity ===
+Alright, two different ways to do it
+
+==== Quick'n dirty ====
 This method WILL NOT enable you to do a "perfect" grip. It's quick'n dirty.
 
 To add a grip in Unity we need the [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Unity-Base-Project#avatarutilwindow-unity-editor-script avatarutilwindow-unity-editor-script]
@@ -326,7 +329,24 @@ The "rod" will, most likely, not match with your hands! Don't worry about that t
 
 When you're done with the right hand, just click "Mirror Right Hand Pose to => Left Hand", in the "Avatar Utility"-window.
 
-You can also delete the "HandTargetGuide"-Object.
+You can now delete the "HandTargetGuide"-Object.
+
+==== Individual ====
+A Handy Way to Get Your Avatar's Saber Grip Just Right
+
+*Make a Cube (3D Object) in Unity, and scale it to .025/.025/.2; (This will be your default BS grip reference.)
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_2_hand_1.png]]
+
+*Position the cube squarely in the middle of your avatar's hand
+*Copy the X/Y positions to your LeftHand/RightHand object, then slide along Z until it's at the top of the grip, as pictured
+*Copy the position over to the other hand (with opposite X)
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_2_hand_2.png]]
+
+Now you just need to select the "rotate" tool, go to the right-hand and move the fingers in such a way that they resemble a grip.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_hand_3.png]]
+
 
 == Movement ==
 You need to create a couple of empty objects on the base:
