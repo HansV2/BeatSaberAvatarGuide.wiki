@@ -356,7 +356,6 @@ You need to create a couple of empty objects on the base:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_1.png]]
 Create and name them:
 * Head
-* Body
 * LeftHand (you halready have that if you were [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#using-unity using Unity] while creating the grip)
 * RightHand (you halready have that if you were [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#using-unity using Unity] while creating the grip)
 
@@ -374,8 +373,19 @@ When you're happy with the position go to the Head of the avatar and create an e
 ATTENTION:
 If you move the "Head" now, you'll have to delete and re-create the "HeadTarget" and drag it into the "Head" again.
 
-=== Body ===
+=== Hands ===
+Example used is the right-hand, since the process is the same for the left-hand.
 
+Move the object you name "RightHand" in front of the right-hand of the avatar. It should be where you later want the "Saber" to be. Place it slightly in front of the hand, otherwise it'll look like you're touching the part of the saber with which you cut.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_hand_1.png]]
+
+When you're happy with the position go to the Wrist of the avatar and create an empty object there and name it "HeadTarget". Then Drag it onto the "Hand"-object you created earlier:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_hand_2.png]]
+
+ATTENTION:
+If you move the "Hand" now, you'll have to delete and re-create the "HandTarget" and drag it into the "Hand" again.
 
 == Exporting ==
 == Dynamic Bones ==
