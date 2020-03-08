@@ -401,7 +401,7 @@ You can Drag&Drop the object into the corresponsing slots, or you can follow the
 *4. Click on the element (it will be the one with the colored cube in front and does NOT have the "Target"-suffix)
 *5. once clicked, it will be added. You can now close this window
 
-To the steps above for all of your GameObjects (Head / LeftHand / RightHand)
+Do the steps above for all of your GameObjects (Head / LeftHand / RightHand)
 
 == Exporting ==
 == Dynamic Bones ==
