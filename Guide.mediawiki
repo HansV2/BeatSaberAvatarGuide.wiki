@@ -387,6 +387,22 @@ When you're happy with the position go to the Wrist of the avatar and create an 
 ATTENTION:
 If you move the "Hand" now, you'll have to delete and re-create the "HandTarget" and drag it into the "Hand" again.
 
+=== Script ===
+If you haven't added the IK-Manager yet, do that now:
+[https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#ik-manager Adding IK-Manager]
+
+You can Drag&Drop the object into the corresponsing slots, or you can follow the numbers:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_script.png]]
+
+*1. Select the element which has the script
+*2. Click on the circle next to an Element under the "IK Targets" section
+*3. Type in the name of the element you want to add
+*4. Click on the element (it will be the one with the colored cube in front and does NOT have the "Target"-suffix)
+*5. once clicked, it will be added. You can now close this window
+
+To the steps above for all of your GameObjects (Head / LeftHand / RightHand)
+
 == Exporting ==
 == Dynamic Bones ==
 == Animation ==
