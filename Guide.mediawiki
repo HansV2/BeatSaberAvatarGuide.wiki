@@ -356,6 +356,7 @@ You need to create a couple of empty objects on the base:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_1.png]]
 Create and name them:
 * Head
+* Body
 * LeftHand (you halready have that if you were [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#using-unity using Unity] while creating the grip)
 * RightHand (you halready have that if you were [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#using-unity using Unity] while creating the grip)
 
@@ -404,6 +405,28 @@ You can Drag&Drop the object into the corresponsing slots, or you can follow the
 Do the steps above for all of your GameObjects (Head / LeftHand / RightHand)
 
 == Exporting ==
+If you made it until here, you are *technicaly* done.
+
+Go to the and re-check that your [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#avatar-descriptor Avatar Descriptor] is properly placed and has the neccessary information filled out.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_export.png]]
+
+You can test your avatar now to check that everything works as expected.
+
+* the Avatar should move with you (Head/Arms/Hands)
+* hair/clothes should be stiff (we will fix that next)
+
+Notes:
+Depending on your Avatar, the legs might cross when you crouch.
+
+To fix that, go into the IK Manager Advance and look for the "swiffel offset".
+
+This changes the angle at which the knees bend. You have to play around with it a bit, since every avatar is different.
+
+A positive value moves the knees to the right, and a negative value moves them to the left, from the avatar's perspective.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_swiffel_offset.png]]
+
 == Dynamic Bones ==
 == Animation ==
 == In closing ==
