@@ -447,6 +447,8 @@ Refer to the [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#usage-1 
 
 To make things more realistic you can use the "Distrib" sections of the script. There you can add a "flow" of the values. X-Axis top being 100% of the value and 0% at the bottom. Y-Axis left is your "root" and the right is the last child-bone. With this you can make, for example, something stiff at the start and have it flowing/swinging at the end.
 
+For a more in-depth look at dynamic bones i can recommend [https://www.youtube.com/watch?v=GXrllGsGlFI this video tutorial]
+
 ===Dynamic Bone Collider===
 ===Usage===
 ===Value-Resources===
