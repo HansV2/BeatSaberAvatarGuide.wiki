@@ -437,16 +437,26 @@ You need 2 scripts:
 ===Dynamic Bone===
 Add "Dynamic Bone" to the root and add the thing you want to have 'jiggle' as "Root"
 
+Take note that not only the bone you select will be animated, but also all of its children. So if you want to make hair jiggle, it's (sometimes) enough to select the root of the hair.
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_bone.png]]
 
 As for what to put as values, you'll have to play around with it until it satisfies you. Since, every model is different, as is every material on a model, there is no "one right" value. You can play around with the different values in play-mode, just remember to copy the values before exiting play-mode.
 
 Refer to the [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#usage-1 "Value-Resources"-section] to get rough ideas what values might "feel" good.
 
+To make things more realistic you can use the "Distrib" sections of the script. There you can add a "flow" of the values. X-Axis top being 100% of the value and 0% at the bottom. Y-Axis left is your "root" and the right is the last child-bone. With this you can make, for example, something stiff at the start and have it flowing/swinging at the end.
+
 ===Dynamic Bone Collider===
 ===Usage===
 ===Value-Resources===
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/dynamic+bones+settings+because+retards+dont+want+to+try+shit+out+for+themselves+because+theyre+retards.png]]
 
 == Animation ==
+== Citations/References ==
+* [https://bs.assistant.moe/Avatars/ Original Avatar-Guide]
+* [https://www.youtube.com/watch?v=wJl3iyAsrao in depht avatar tutorial video]
+* [https://www.youtube.com/watch?v=GXrllGsGlFI in depht dynamic bone tutorial video]
+* [https://puu.sh/A0AJL/ce8f4c3106.png Dynamic Bone Values]
 == In closing ==
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/b47.png]]
