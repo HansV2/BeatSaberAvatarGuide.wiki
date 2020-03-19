@@ -431,11 +431,17 @@ A positive value moves the knees to the right, and a negative value moves them t
 Alright, time to add some jiggles. This section will do the hair of our example-model, since the process si the same for everything else.
 
 You need 2 scripts:
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_scripts.png]]
 
 ===Dynamic Bone===
 Add "Dynamic Bone" to the root and add the thing you want to have 'jiggle' as "Root"
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_bone.png]]
+
+As for what to put as values, you'll have to play around with it until it satisfies you. Since, every model is different, as is every material on a model, there is no "one right" value. You can play around with the different values in play-mode, just remember to copy the values before exiting play-mode.
+
+Refer to the [https://github.com/HansV2/BeatSaberAvatarGuide/wiki/Guide#usage-1 "Value-Resources"-section] to get rough ideas what values might "feel" good.
 
 ===Dynamic Bone Collider===
 ===Usage===
