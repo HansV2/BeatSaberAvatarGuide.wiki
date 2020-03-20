@@ -483,4 +483,15 @@ You might notice that it's still clipping, no worries:
 * [https://www.youtube.com/watch?v=GXrllGsGlFI in depht dynamic bone tutorial video]
 * [https://puu.sh/A0AJL/ce8f4c3106.png Dynamic Bone Values]
 == In closing ==
+
+Congratulation, now you tried something new and are better because of the experience alone!
+
+Man that took a long time to make, and probably a long time to read. Thanks for sticking around till the end!
+
+From time to time I stream on Twitch, of course, i'll try to answer questions as best I can:
+
+[[https://www.twitch.tv/hansv2 Follow me, pls no bully]]
+
+I'm also on Discord: IRushYou#5291
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/b47.png]]
