@@ -466,7 +466,13 @@ Reduce it until you see it, then play around with it until it barely encompasses
 Now you need to add this Collider to every "Dynamic Bone"-script which should respect this collider:
 
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_bone_collider_2.png]]
-===Usage===
+
+Of course, you can use that collider multiple times.
+
+You might notice that it's still clipping, worries:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_bone_collider_3.png]]
+
 ===Value-Resources===
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/dynamic+bones+settings+because+retards+dont+want+to+try+shit+out+for+themselves+because+theyre+retards.png]]
 
