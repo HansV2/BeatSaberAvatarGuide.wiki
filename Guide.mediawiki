@@ -450,6 +450,22 @@ To make things more realistic you can use the "Distrib" sections of the script. 
 For a more in-depth look at dynamic bones i can recommend [https://www.youtube.com/watch?v=GXrllGsGlFI this video tutorial]
 
 ===Dynamic Bone Collider===
+You might have noticed that the stuff you made jiggle clips through your model (esspecially noticable on hair).
+
+To fix this we need to add Dynamic Bone Collider, so that the jiggle knows where to stop jiggling.
+Technically you can add the "Dynamic Bone Collider"-script wherever you want. I like adding it to the bone that should stop the jiggling.
+
+Since the example is done on the hair, lets first prevent it clipping through the skull:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_bone_collider_1.png]]
+
+Note that you might not see anything in the main-window, since the the radius is quiet large.
+Reduce it until you see it, then play around with it until it barely encompasses the thing you want to have stop the jiggle.
+
+
+Now you need to add this Collider to every "Dynamic Bone"-script which should respect this collider:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_bone_collider_2.png]]
 ===Usage===
 ===Value-Resources===
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/dynamic+bones+settings+because+retards+dont+want+to+try+shit+out+for+themselves+because+theyre+retards.png]]
