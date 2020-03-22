@@ -477,6 +477,28 @@ You might notice that it's still clipping, no worries:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/dynamic+bones+settings+because+retards+dont+want+to+try+shit+out+for+themselves+because+theyre+retards.png]]
 
 == Animation ==
+Animation time!
+
+The basics first, copy your model (ctrl+c and ctrl+v).
+
+This is VERY important! When you create the initial animation, it will destroy the model, like, unfixable. So we create a copy, so that our real model is save.
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_copy.png]]
+
+Next, either hide the real model or move the copy, so that you can see what you are doing with the copy:
+
+Hiding:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_hide.png]]
+
+Moving (just drag the):
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_move.png]]
+
+Now lets create the basic Animation-Component:
+
+[[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_animation_create.png]]
+
 == Citations/References ==
 * [https://bs.assistant.moe/Avatars/ Original Avatar-Guide]
 * [https://www.youtube.com/watch?v=wJl3iyAsrao in depht avatar tutorial video]
