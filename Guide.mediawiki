@@ -474,6 +474,8 @@ You might notice that it's still clipping, no worries:
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/Unity_jiggle_bone_collider_3.png]]
 
 ===Value-Resources===
+[https://gist.github.com/SrPhilippe/43c1bad021fab173d3ef1d5255d53f53 Example values]
+
 [[https://github.com/HansV2/BeatSaberAvatarGuide/raw/master/material/images/unity/dynamic+bones+settings+because+retards+dont+want+to+try+shit+out+for+themselves+because+theyre+retards.png]]
 
 == Animation ==
