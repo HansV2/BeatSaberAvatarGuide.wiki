@@ -44,10 +44,11 @@ If you're reading this guide, you might already have an Avatar at hand, which yo
 If not, there are a few sited where you can look around and get one:
 *[https://www.deviantart.com/mmd-many-downloads/gallery/30982807/model-downloads MikuMikuDance]
 *[https://vrcmods.com/ VRChat]
+*[https://www.models-resource.com/ video game models]
 
 There are a couple of constrains though:
 
-In this guide, we assume that you have a Humanoid-Model (on two legs, with two arms and a head), which already has bones and textures.
+In this guide, we assume that you have a Humanoid-Model (on two legs, with two arms and a head), which already has bones and textures. Depending on where you got the model additional steps (not covered in this guide) might me neccessary to prepare the model.
 
 ==== Blender ====
 The version of blender doesn't really matter.
